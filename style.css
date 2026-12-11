@@ -8,8 +8,9 @@
   --text-2: #3F3F3B;
   --muted: #5F5F5A;
   --muted-dark: #A3A3A0;
+  --accent-dark: #6FA8E0; /* Akzent auf dunklem Grund */
   --line-dark: #3A3A38;
-  --accent: #C2410C; /* Alternativen: #1D4ED8, #15803D, #141414 */
+  --accent: #005BA4; /* Bochum-Blau */
 
   --sans: 'IBM Plex Sans', system-ui, sans-serif;
   --mono: 'IBM Plex Mono', ui-monospace, monospace;
@@ -72,7 +73,8 @@ h2 {
   border-bottom: 1px solid var(--ink);
 }
 
-.logo { font-size: 15px; font-weight: 500; padding: 12px 0; }
+.logo { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; padding: 12px 0; }
+.mark { width: 22px; height: 22px; flex: none; }
 
 .nav { display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 14px; }
 .nav a { padding: 12px 0; }
@@ -92,7 +94,7 @@ h2 {
 
 .eyebrow { font-size: 13px; color: var(--muted); letter-spacing: 0.04em; }
 
-.hero h1, .hero-title {
+.hero h1 {
   font-size: clamp(44px, 7vw, 104px);
   font-weight: 500;
   line-height: 0.98;
@@ -227,6 +229,7 @@ h2 {
 /* Abschluss */
 
 .contact { background: var(--ink); color: var(--bg); }
+.contact .accent { color: var(--accent-dark); }
 
 .contact-inner {
   padding-top: 120px;
@@ -269,9 +272,3 @@ h2 {
 
 /* Projektzeile ohne Link (z. B. privates Projekt): kein Hover-Effekt */
 div.row:hover { background: none; }
-
-/* Seite im Aufbau (nur master) */
-.wip { min-height: 100vh; display: flex; flex-direction: column; }
-.wip-main { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 32px; padding: 96px 0; }
-.wip-foot { padding: 24px 0; border-top: 1px solid var(--ink); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; }
-.wip-dot { display: inline-block; width: 8px; height: 8px; margin-right: 10px; background: var(--accent); }
