@@ -92,7 +92,7 @@ h2 {
 
 .eyebrow { font-size: 13px; color: var(--muted); letter-spacing: 0.04em; }
 
-.hero h1 {
+.hero h1, .hero-title {
   font-size: clamp(44px, 7vw, 104px);
   font-weight: 500;
   line-height: 0.98;
@@ -269,3 +269,9 @@ h2 {
 
 /* Projektzeile ohne Link (z. B. privates Projekt): kein Hover-Effekt */
 div.row:hover { background: none; }
+
+/* Seite im Aufbau (nur master) */
+.wip { min-height: 100vh; display: flex; flex-direction: column; }
+.wip-main { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 32px; padding: 96px 0; }
+.wip-foot { padding: 24px 0; border-top: 1px solid var(--ink); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; }
+.wip-dot { display: inline-block; width: 8px; height: 8px; margin-right: 10px; background: var(--accent); }
