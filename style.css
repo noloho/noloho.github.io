@@ -272,3 +272,6 @@ h2 {
 
 /* Projektzeile ohne Link (z. B. privates Projekt): kein Hover-Effekt */
 div.row:hover { background: none; }
+
+/* Von Freunden */
+.section-friends { padding-bottom: 120px; }
