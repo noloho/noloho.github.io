@@ -3,8 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Noah – Entwickler-Portfolio</title>
-  <meta name="description" content="Portfolio von Noah (Digi), Entwickler.">
+  <title>Noah – Entwickler aus Bochum</title>
+  <meta name="description" content="Noah, Full-Stack-Entwickler aus Bochum: .NET, C#, MAUI, Azure und CI/CD.">
+  <link rel="alternate" hreflang="de" href="https://noloho.github.io/">
+  <link rel="alternate" hreflang="en" href="https://noloho.github.io/en/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
@@ -16,28 +18,26 @@
 <div class="wrap">
 
   <header class="site-header">
-    <a class="logo mono" href="#top">noah<span class="accent">/</span>digi</a>
+    <a class="logo mono" href="#top">noah<span class="accent">/</span>bochum</a>
     <nav class="nav mono" aria-label="Hauptnavigation">
       <a href="#arbeit"><span class="muted">01</span> Arbeit</a>
       <a href="#ueber"><span class="muted">02</span> Über</a>
-      <a href="#kontakt"><span class="muted">03</span> Kontakt</a>
+      <a href="#werkzeuge"><span class="muted">03</span> Werkzeuge</a>
     </nav>
-    <!-- Statusanzeige: ganzes <div> löschen, wenn du nicht verfügbar bist -->
-    <div class="status mono"><span class="status-dot" aria-hidden="true"></span>Offen für Projekte</div>
+    <div class="lang mono" aria-label="Sprache"><span aria-current="true">DE</span> <span class="muted">/</span> <a href="en/" hreflang="en" lang="en">EN</a></div>
   </header>
 
   <section class="hero">
-    <div class="eyebrow mono">ENTWICKLER — [STADT], DEUTSCHLAND</div>
+    <div class="eyebrow mono">ENTWICKLER — BOCHUM, DEUTSCHLAND</div>
     <h1>Software, die einfach läuft<span class="accent">.</span></h1>
-    <p class="lead">Ich bin Noah, online meist Digi. Ich entwickle [SCHWERPUNKT, z. B. Web-Backends und Automatisierungen] und betreibe meine eigene Infrastruktur, weil ich wissen will, wie Dinge von unten funktionieren.</p>
+    <p class="lead">Ich bin Noah, Full-Stack-Entwickler mit .NET, C# und MAUI. Ich baue Anwendungen auf Azure, automatisiere Builds und Deployments mit CI/CD und betreibe meine eigene Infrastruktur, weil ich wissen will, wie Dinge von unten funktionieren.</p>
     <div class="actions">
       <a class="btn btn-solid mono" href="#arbeit">Projekte ansehen ↓</a>
-      <a class="btn btn-outline mono" href="#">[Lebenslauf (PDF)] ↗</a>
+      <a class="btn btn-outline mono" href="https://github.com/noloho">GitHub ↗</a>
     </div>
   </section>
 
-  <!-- Vorschaubilder: <figure class="thumb"><img src="images/…"></figure> pro Projekt optional.
-       Solange es keine Bilder gibt, bleibt class="projects no-thumbs" gesetzt. -->
+  <!-- Vorschaubilder: <figure class="thumb"><img src="images/…"></figure> pro Projekt optional. Solange es keine Bilder gibt, bleibt class="projects no-thumbs" gesetzt. -->
   <section id="arbeit" class="section-work">
     <div class="section-head">
       <h2>Ausgewählte Arbeiten</h2>
@@ -63,16 +63,16 @@
 
       <a class="row" href="#">
         <span class="row-num mono">03</span>
-        <span class="row-title">[OPEN-SOURCE-BEITRAG]</span>
-        <span class="row-desc">[Ein Satz: Repository, dein Beitrag, warum er wichtig war.]</span>
+        <span class="row-title">[PROJEKTNAME]</span>
+        <span class="row-desc">[Ein Satz: welches Problem, was du gebaut hast, was dabei herauskam.]</span>
         <span class="row-stack mono">[STACK]</span>
         <span class="row-year mono">[JAHR] ↗</span>
       </a>
 
       <a class="row" href="#">
         <span class="row-num mono">04</span>
-        <span class="row-title">[BERUFLICHES PROJEKT]</span>
-        <span class="row-desc">[Ein Satz: Kontext, deine Rolle, messbares Ergebnis.]</span>
+        <span class="row-title">[PROJEKTNAME]</span>
+        <span class="row-desc">[Ein Satz: Kontext, deine Rolle, Ergebnis.]</span>
         <span class="row-stack mono">[STACK]</span>
         <span class="row-year mono">[JAHR] ↗</span>
       </a>
@@ -95,34 +95,32 @@
     </div>
   </section>
 
-  <section class="section-tools">
+  <section id="werkzeuge" class="section-tools">
     <h2>Werkzeuge</h2>
     <div class="tools">
-      <div><h3 class="label mono">SPRACHEN</h3><ul><li>[SPRACHE]</li><li>[SPRACHE]</li><li>[SPRACHE]</li></ul></div>
-      <div><h3 class="label mono">FRAMEWORKS</h3><ul><li>[FRAMEWORK]</li><li>[FRAMEWORK]</li><li>[FRAMEWORK]</li></ul></div>
-      <div><h3 class="label mono">INFRASTRUKTUR</h3><ul><li>TrueNAS SCALE</li><li>Linux</li><li>[WEITERES]</li></ul></div>
-      <div><h3 class="label mono">ALLTAG</h3><ul><li>Git</li><li>GitHub</li><li>[EDITOR]</li><li>[WEITERES]</li></ul></div>
+      <div><h3 class="label mono">SPRACHEN</h3><ul><li>C#</li><li>SQL</li><li>[WEITERE]</li></ul></div>
+      <div><h3 class="label mono">FRAMEWORKS</h3><ul><li>.NET</li><li>.NET MAUI</li><li>ASP.NET Core</li></ul></div>
+      <div><h3 class="label mono">CLOUD &amp; INFRASTRUKTUR</h3><ul><li>Azure</li><li>Azure DevOps · CI/CD</li><li>TrueNAS SCALE</li><li>Linux</li></ul></div>
+      <div><h3 class="label mono">ALLTAG</h3><ul><li>Git</li><li>GitHub</li><li>[EDITOR]</li></ul></div>
     </div>
   </section>
 
 </div>
 
-<section id="kontakt" class="contact">
+<footer class="contact">
   <div class="wrap contact-inner">
-    <span class="mono small contact-muted">03 — Kontakt</span>
-    <h2 class="contact-title">Schreib mir<span class="accent">.</span></h2>
-    <a class="contact-mail" href="mailto:name@domain.de">[name@domain.de]</a>
+    <span class="mono small contact-muted">Ende</span>
+    <h2 class="contact-title">Danke fürs Vorbeischauen<span class="accent">.</span></h2>
     <div class="contact-links mono">
       <a href="https://github.com/noloho">GitHub ↗</a>
-      <a href="#">[LinkedIn] ↗</a>
-      <a href="#">[Lebenslauf] ↗</a>
+      <a href="#top">Nach oben ↑</a>
     </div>
-    <footer class="site-footer mono small">
-      <span>© 2026 Noah [NACHNAME]</span>
+    <div class="site-footer mono small">
+      <span>© 2026 Noah</span>
       <span>Handgebaut. Kein Template, kein Tracking.</span>
-    </footer>
+    </div>
   </div>
-</section>
+</footer>
 
 </body>
 </html>

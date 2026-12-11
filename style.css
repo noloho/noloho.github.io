@@ -77,14 +77,9 @@ h2 {
 .nav { display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 14px; }
 .nav a { padding: 12px 0; }
 
-.status {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 13px;
-  color: var(--text-2);
-}
-.status-dot { width: 8px; height: 8px; background: var(--accent); }
+.lang { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.lang a, .lang span[aria-current] { padding: 12px 0; }
+.lang span[aria-current] { color: var(--accent); }
 
 /* Hero */
 
@@ -229,7 +224,7 @@ h2 {
   gap: 4px;
 }
 
-/* Kontakt */
+/* Abschluss */
 
 .contact { background: var(--ink); color: var(--bg); }
 
@@ -246,15 +241,6 @@ h2 {
   font-size: clamp(40px, 6vw, 88px);
   line-height: 1;
   letter-spacing: -0.03em;
-}
-
-.contact-mail {
-  align-self: flex-start;
-  font-size: clamp(22px, 3vw, 40px);
-  font-weight: 500;
-  text-decoration: underline;
-  text-underline-offset: 8px;
-  text-decoration-thickness: 1px;
 }
 
 .contact-links {
