@@ -8,8 +8,9 @@
   --text-2: #3F3F3B;
   --muted: #5F5F5A;
   --muted-dark: #A3A3A0;
+  --accent-dark: #6FA8E0; /* Akzent auf dunklem Grund */
   --line-dark: #3A3A38;
-  --accent: #C2410C; /* Alternativen: #1D4ED8, #15803D, #141414 */
+  --accent: #005BA4; /* Bochum-Blau */
 
   --sans: 'IBM Plex Sans', system-ui, sans-serif;
   --mono: 'IBM Plex Mono', ui-monospace, monospace;
@@ -72,7 +73,8 @@ h2 {
   border-bottom: 1px solid var(--ink);
 }
 
-.logo { font-size: 15px; font-weight: 500; padding: 12px 0; }
+.logo { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; padding: 12px 0; }
+.mark { width: 22px; height: 22px; flex: none; }
 
 .nav { display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 14px; }
 .nav a { padding: 12px 0; }
@@ -227,6 +229,7 @@ h2 {
 /* Abschluss */
 
 .contact { background: var(--ink); color: var(--bg); }
+.contact .accent { color: var(--accent-dark); }
 
 .contact-inner {
   padding-top: 120px;
