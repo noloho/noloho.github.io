@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noah – Entwickler-Portfolio</title>
+  <meta name="description" content="Portfolio von Noah (Digi), Entwickler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<div class="wrap">
+
+  <header class="site-header">
+    <a class="logo mono" href="#top">noah<span class="accent">/</span>digi</a>
+    <nav class="nav mono" aria-label="Hauptnavigation">
+      <a href="#arbeit"><span class="muted">01</span> Arbeit</a>
+      <a href="#ueber"><span class="muted">02</span> Über</a>
+      <a href="#kontakt"><span class="muted">03</span> Kontakt</a>
+    </nav>
+    <!-- Statusanzeige: ganzes <div> löschen, wenn du nicht verfügbar bist -->
+    <div class="status mono"><span class="status-dot" aria-hidden="true"></span>Offen für Projekte</div>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow mono">ENTWICKLER — [STADT], DEUTSCHLAND</div>
+    <h1>Software, die einfach läuft<span class="accent">.</span></h1>
+    <p class="lead">Ich bin Noah, online meist Digi. Ich entwickle [SCHWERPUNKT, z. B. Web-Backends und Automatisierungen] und betreibe meine eigene Infrastruktur, weil ich wissen will, wie Dinge von unten funktionieren.</p>
+    <div class="actions">
+      <a class="btn btn-solid mono" href="#arbeit">Projekte ansehen ↓</a>
+      <a class="btn btn-outline mono" href="#">Lebenslauf (PDF) ↗</a>
+    </div>
+  </section>
+
+  <!-- Vorschaubilder: <figure class="thumb"> pro Projekt optional.
+       Ohne Bilder überall: class="projects no-thumbs" setzen. -->
+  <section id="arbeit" class="section-work">
+    <div class="section-head">
+      <h2>Ausgewählte Arbeiten</h2>
+      <span class="mono muted small">01 — 04</span>
+    </div>
+    <div class="projects">
+
+      <a class="row" href="#">
+        <span class="row-num mono">01</span>
+        <span class="row-title">Homelab &amp; NAS</span>
+        <span class="row-desc">Selbst gehosteter Speicher und Smart-Home-Zentrale auf TrueNAS SCALE: Backups, eigene Dienste, alles im eigenen Netz.</span>
+        <span class="row-stack mono">TrueNAS SCALE · ZFS · [DIENSTE]</span>
+        <span class="row-year mono">laufend ↗</span>
+        <figure class="thumb"><img src="images/projekt-01.png" alt="Screenshot Homelab" loading="lazy"></figure>
+      </a>
+
+      <a class="row" href="#">
+        <span class="row-num mono">02</span>
+        <span class="row-title">[PROJEKTNAME]</span>
+        <span class="row-desc">[Ein Satz: welches Problem, was du gebaut hast, was dabei herauskam.]</span>
+        <span class="row-stack mono">[STACK]</span>
+        <span class="row-year mono">[JAHR] ↗</span>
+        <figure class="thumb"><img src="images/projekt-02.png" alt="Screenshot [PROJEKTNAME]" loading="lazy"></figure>
+      </a>
+
+      <a class="row" href="#">
+        <span class="row-num mono">03</span>
+        <span class="row-title">[OPEN-SOURCE-BEITRAG]</span>
+        <span class="row-desc">[Ein Satz: Repository, dein Beitrag, warum er wichtig war.]</span>
+        <span class="row-stack mono">[STACK]</span>
+        <span class="row-year mono">[JAHR] ↗</span>
+        <figure class="thumb"><img src="images/projekt-03.gif" alt="Demo [OPEN-SOURCE-BEITRAG]" loading="lazy"></figure>
+      </a>
+
+      <a class="row" href="#">
+        <span class="row-num mono">04</span>
+        <span class="row-title">[BERUFLICHES PROJEKT]</span>
+        <span class="row-desc">[Ein Satz: Kontext, deine Rolle, messbares Ergebnis.]</span>
+        <span class="row-stack mono">[STACK]</span>
+        <span class="row-year mono">[JAHR] ↗</span>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="ueber" class="section-about">
+    <div class="about-head">
+      <span class="mono muted small">02 — Über</span>
+      <h2>Über mich</h2>
+    </div>
+    <div class="about-body">
+      <p>[2–3 Sätze: woher du kommst, was du gerade machst und was dich an Software reizt.]</p>
+      <p>Mir ist wichtig, dass Systeme verständlich bleiben: lieber eine langweilige, gut dokumentierte Lösung als eine clevere, die nur ich durchschaue.</p>
+      <aside class="offscreen">
+        <span class="label mono">ABSEITS VOM BILDSCHIRM</span>
+        <span>Ich schraube an einem Mercedes W124 200D von 1985. Fehlersuche an einem alten Diesel ist erstaunlich nah am Debugging.</span>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section-tools">
+    <h2>Werkzeuge</h2>
+    <div class="tools">
+      <div><h3 class="label mono">SPRACHEN</h3><ul><li>[SPRACHE]</li><li>[SPRACHE]</li><li>[SPRACHE]</li></ul></div>
+      <div><h3 class="label mono">FRAMEWORKS</h3><ul><li>[FRAMEWORK]</li><li>[FRAMEWORK]</li><li>[FRAMEWORK]</li></ul></div>
+      <div><h3 class="label mono">INFRASTRUKTUR</h3><ul><li>TrueNAS SCALE</li><li>Linux</li><li>[WEITERES]</li></ul></div>
+      <div><h3 class="label mono">ALLTAG</h3><ul><li>Git</li><li>[EDITOR]</li><li>[WEITERES]</li></ul></div>
+    </div>
+  </section>
+
+</div>
+
+<section id="kontakt" class="contact">
+  <div class="wrap contact-inner">
+    <span class="mono small contact-muted">03 — Kontakt</span>
+    <h2 class="contact-title">Schreib mir<span class="accent">.</span></h2>
+    <a class="contact-mail" href="mailto:name@domain.de">[name@domain.de]</a>
+    <div class="contact-links mono">
+      <a href="#">GitHub ↗</a>
+      <a href="#">LinkedIn ↗</a>
+      <a href="#">Lebenslauf ↗</a>
+    </div>
+    <footer class="site-footer mono small">
+      <span>© 2026 Noah [NACHNAME]</span>
+      <span>Handgebaut. Kein Template, kein Tracking.</span>
+    </footer>
+  </div>
+</section>
+
+</body>
+</html>
